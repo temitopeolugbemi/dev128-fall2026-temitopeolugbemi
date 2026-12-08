@@ -94,4 +94,5 @@ Checks performed on the app:
 ## Acknowledgments
 
 * **Built with**: Python, SQLite3, and Streamlit.  
-* **Design Standards**: Implemented following object‑oriented design and three‑tier architectural practices.
+* **Design Standards**: Implemented following object‑oriented design and three‑tier architectural practices.  
+* **AI Assistance**: I used AI tools for debugging tips and to look up Streamlit and SQLite documentation, as permitted by the course. The design, schema, and code are my own work, and I can explain every part of the project.
