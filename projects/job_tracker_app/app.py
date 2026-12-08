@@ -2,7 +2,7 @@
 
 import streamlit as st
 from datetime import date
-from projects.final_project.store import ApplicationStore
+from store import ApplicationStore
 
 st.set_page_config(
     page_title="Job Application Tracker & Link Shortener",
